@@ -20,6 +20,6 @@
 - change the name of your new string. naming convention: option$GotoWorldSubworldPicture $ stands for 1,2,3 or 4 (e.g. option3IceworldSnowvillageElder)
 - change the content of your string by writing an option
 - open your activity and change `optionGotoWorldSubworldPicture` to the name of your newly created string. You'll find it in the line: `buttonOption1.setText(getResources().getString(R.string.optionGotoWorldSubworldPicture));`
-- open your activity and change `MainActivity` to the name of your Picture (activityWorldSubworldPicture see above). You'll find it in the line `startActivity(new Intent(MainActivity.this, BlankActivity.class)`
+- open your activity and change `MainActivity` to the name of your activity (activityWorldSubworldPicture see above). You'll find it in the line `startActivity(new Intent(MainActivity.this, BlankActivity.class)`
 - in the same line change `BlankActivity` to the activity the option leads to
 - redo previous steps for options 1,2,3 and 4
