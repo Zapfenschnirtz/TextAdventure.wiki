@@ -1,5 +1,5 @@
 ### Create Activity and registering it in the AndroidManifest.xml
-- choose a NAME for your new Picture. naming convention: activityWorldSubworldPicture (e.q. activityIceworldSnowvillageElder)
+- choose a NAME for your new activity. naming convention: activityWorldSubworldPicture (e.q. activityIceworldSnowvillageElder)
 - make a copy of BlankActivity (same folder) and give it your chosen NAME in the process
 - open manifests/AndroidManifest.xml and insert 
 `<activity android:name=".NAME" android:label="NAME" android:theme="@style/AppTheme"> </activity>`
