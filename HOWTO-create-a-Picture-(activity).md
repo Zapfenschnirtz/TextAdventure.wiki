@@ -6,7 +6,7 @@
 (replace NAME with your chosen NAME)
 
 ### Implement image in your activity
-- copy an image of your choosing into the drawable folder. naming convention: imageWorldSubworldPicture
+- copy an image file of your choosing into the drawable folder. naming convention: imageWorldSubworldPicture
 - open your activity and change `image_world_subworld_picture` to the name of your image. You'll find it in the line:  `image.setImageDrawable(getResources().getDrawable(R.drawable.image_world_subworld_picture));` 
 ### Tell a story
 - open the values/stories.xml file
